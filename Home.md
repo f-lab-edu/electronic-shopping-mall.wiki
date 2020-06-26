@@ -1,1 +1,11 @@
-Welcome to the electronic-shopping-mall wiki!
+## 전자상가
+전자상가는 다나와를 모티브한 전자 상품 가격 비교 어플리케이션입니다.   
+백엔드에 집중하기 위해서 프론트엔드는 카카오 오븐([electronic-shopping-mall](https://ovenapp.io/view/CqS6iGTkM4NpGOPQcfrqcQG6uQRftAbN/))을 사용하여 전자상가 화면을 구성했습니다.   
+구성한 화면을 바탕으로 필요한 기능들을 정의했고 각 기능들은 이슈를 생성해서 관리했습니다.   
+브랜치 전략으로 Git Flow를 사용했고 모든 코드는 코드 리뷰를 진행한 후에 반영되도록 했습니다.
+
+## 기능
+* 회원가입 및 로그인(유저)
+* 상품 조회 및 가격 비교(유저)
+* 관심상품(유저)
+* 상품 정보 관리(관리자)
